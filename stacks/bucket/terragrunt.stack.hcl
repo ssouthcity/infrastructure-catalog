@@ -4,7 +4,7 @@ locals {
 }
 
 unit "bucket" {
-  source = "github.com/ssouthcity/infrastructure-catalog//units/bucket"
+  source = "github.com/ssouthcity/infrastructure-catalog//units/cloudflare/bucket"
   path   = "bucket"
 
   values = {
