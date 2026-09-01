@@ -7,6 +7,8 @@ unit "bucket" {
   source                 = "../..//units/cloudflare/bucket"
   update_source_with_cas = true
 
+  path = "bucket"
+
   values = {
     account_id = local.account_id
     name       = values.name
